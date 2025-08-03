@@ -6,7 +6,7 @@
 ### **Captura de pantalla de la lista de todas las películas:**
 
 
-** 1)** 
+**1)** 
 
 <img width="1917" height="727" alt="image" src="https://github.com/user-attachments/assets/ce921e6b-5f25-4367-8d59-0c881f80a9c0" />
 
