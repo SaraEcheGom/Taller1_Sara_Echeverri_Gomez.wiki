@@ -10,6 +10,12 @@
 ### Una captura de pantalla en la que la lista de películas se ajusta a una ventana de tamaño pequeño (reduzca el tamaño de la ventana del navegador). La captura debe contener la barra de navegación:
 <img width="732" height="893" alt="image" src="https://github.com/user-attachments/assets/ddd319fd-480c-479d-a379-eeb89f14f87a" />
 
+## 3) Sección de Novedades 
+### Una captura de pantalla de las "News" donde las novedades estarán en Horizontal Cards de Bootstrap.
+<img width="996" height="900" alt="image" src="https://github.com/user-attachments/assets/ea4498d3-038a-4d52-8d4c-e0d4e8d83a5a" />
+
+## 4)Gráfica de Películas por Año 
+### Una captura de pantalla de la gráfica de películas por año.
 
 <img width="1460" height="758" alt="image" src="https://github.com/user-attachments/assets/05cbe706-d388-4429-a6e6-b1c5db42387a" />
 
